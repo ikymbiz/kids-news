@@ -1,5 +1,15 @@
 [
   {
+    "id": "4e9a335e-5523-470a-8307-9d00512aaaf7",
+    "podcastName": "Sakura English",
+    "title": "毎日、聞いてると英語が聞こえてきます〜ふたりの会話リスニング【412】",
+    "date": "2026/12/6",
+    "timestamp": 1796551200000,
+    "audio": "https://api.robotstart.jp/api/for-media/v1/articles/378004a3/permanent/with-advertise/podcast/2695118da5afddfb8b8c8007cde9bd6e.mp3",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/9c/83/7b9c836a-0d8e-d171-68fd-27a8d0b0de7f/mza_14299853164239863346.jpg/100x100bb.jpg",
+    "desc": "「ネイティブの話す英語が速すぎて聞こえない」そんな方のための、毎日使える反復リスニングです。英語は合計5回流れます。\n音声のスクリプトは公式Lineから無料でどうぞ！\n⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://sakura-english.jp/pod_line/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\nSakura Englishの新刊 発売中！\nストーリーと型でよくわかる　ふだんの英会話12ヶ月\n⁠https://link.amazon/B083Q2dss"
+  },
+  {
     "id": "8ee90cac-f0a9-11f1-a42d-6b043a284e45",
     "podcastName": "ながら日経",
     "title": "12月6日（日）三菱商事、米国で「ガチャ」100店、企業のサイバー対応業務 残業上限規制の例外に",
