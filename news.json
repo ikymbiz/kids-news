@@ -1,5 +1,25 @@
 [
   {
+    "id": "aec479ff-57df-4af2-b416-b6b7f45c55c3",
+    "podcastName": "Kevin's English Room Podcast",
+    "title": "餅と合う食べ物、合わない食べ物",
+    "date": "2026/12/17",
+    "timestamp": 1797494400000,
+    "audio": "https://anchor.fm/s/260e5c24/podcast/play/131063246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F749639fa-13f1-696d-41da-e7b6549e5b17.mp3",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/a6/09/48/a6094829-27bc-40d1-1715-358cf7295b73/mza_2616815330632459089.jpg/100x100bb.jpg",
+    "desc": "どこが境界線？【トピックリクエスト送り先】https://forms.gle/T1DoGnv361nS8NLc7"
+  },
+  {
+    "id": "16ef4bcf-5fe9-46b9-9d6c-b4954ddd62ca",
+    "podcastName": "News Connect",
+    "title": "【文化欄 #29】カナダの離島に移住して作家に。史上最年少で開高健ノンフィクション賞を獲るまで（ゲスト：上村幸平さん）",
+    "date": "2026/12/17",
+    "timestamp": 1797490500000,
+    "audio": "https://anchor.fm/s/81fb5eec/podcast/play/131505161/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2Ff6bc8b92-c7d9-7495-ac9a-5941aaf0ac18.mp3",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/85/b4/c0/85b4c09c-4db3-707e-0a54-c95e60d3bbac/mza_7861046103707665682.jpg/100x100bb.jpg",
+    "desc": "News Connect 文化欄、ゲストはノンフィクション作家の上村幸平さんです。第24回開高健ノンフィクション賞を史上最年少＆史上初の選考委員全員満票で受賞した上村さん。カナダの先住民ハイダと暮らした日々を描いた『始祖の大地 北洋の先住民ハイダと生きる』執筆の舞台裏を伺いました。「世界中どの土地も、そこに住む人にとっての始祖の大地」と語る真意とは？　ぜひ、書籍と一緒にお楽しみください。\n\n\n▼ゲスト\n上村幸平（ノンフィクション作家・フォトグラファー）\n1998年生まれ、大阪府茨木市出身。カナダ・ブリティッシュコロンビア州在住。早稲田大学法学部で国際人道法、ジャーナリズムについて学ぶ。卒業後の2023年にはカナダ太平洋岸北西部に位置する離島ハイダグワイに移住。現地のNPOで先住民福祉に携わる傍ら、釣り、シーカヤック、狩猟採集や先住民ハイダとの関わりを通して、人間と土地、種間の繫がりと互恵関係について考えている。\n著書『始祖の大地 北洋の先住民ハイダと生きる』：https://amzn.asia/d/0e9eCaKr\n\n\n▼MC\n岩井圭也（小説家）\nX：⁠⁠⁠https://x.com/keiya_iwai⁠⁠\n\n\n▼News Connect 土曜版・日曜版・夕刊版 Spotifyプレイリストはこちら\n🟢土曜版\n⁠⁠https://open.spotify.com/playlist/3MKhzjyNlx96n2Khmt35EK⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n\n\n🔴日曜版\n⁠⁠https://open.spotify.com/playlist/2cAjmNYGXvSXCtPujQSNVb⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n\n\n🔵夕刊版 国際欄\nhttps://open.spotify.com/playlist/3CtpYOPniQT6FEuByBdfg3\n\n\n🟣夕刊版 文化欄\n⁠⁠⁠https://open.spotify.com/playlist/6DSiNeJQwWhV982h3BxOyg\n\n\n▼支援プログラム「Chronicleサポーター」については、こちらをご参照ください。\nhttps://chronicle-inc.net/support\nLISTENで開く"
+  },
+  {
     "id": "a75fd0be-f954-11f1-823d-ab9bb1c91b79",
     "podcastName": "ながら日経",
     "title": "12月17日（木）株主提案の要件「議決権1%以上」に一本化 乱用を抑制、トランプ氏「台湾指導者の考え支持せず」 習氏に伝達",
@@ -580,16 +600,6 @@
     "desc": "12/12（土）開催「NIKKEI\nMIMIYORI FES. ～楽しみながら学（マネ）び解き明かすビジネストレンド最前線！～」内のながら日経公開収録でご紹介するおたよりを募集しています。\n\n \n\n投稿はこちらから\n\nhttps://form.radionikkei.jp/m/program-nagara-20261124\n\n \n\nメッセージテーマは「物価高」。\n\n「どれだけ値上げしても、これだけは手放せない！」というものや\"おすすめ節約術\"などなど…\n\nゲストのお笑いコンビ カナメストーンさん、日経の筒井恒 編集委員と楽しく紹介します。\n\n公開収録の模様は後日ながら日経でも配信予定！たくさんのおたよりお待ちしております！\n\nhttps://form.radionikkei.jp/m/program-nagara-20261124\n\n \n\n※イベントの申し込みは終了しております。\n\n \n\n---------------------------------------------------------------\n\n \n\n■日曜パーソナリティ：横田香峰\n\n\n\n大学卒業後、個別塾の教室長を経て、現在はラジオパーソナリティ・舞台俳優・構成作家として活動"
   },
   {
-    "id": "3bbd96f1-ea5a-43fd-8a8e-57a02cf3807c",
-    "podcastName": "News Connect",
-    "title": "【ニュース小話 #243】投資家バフェット氏死去。彼は何がすごかったのか",
-    "date": "2026/12/5",
-    "timestamp": 1796500800000,
-    "audio": "https://anchor.fm/s/81fb5eec/podcast/play/130728825/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F7b6a1f2e-ddab-325b-48bf-ce1e7fb5fe75.mp3",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/85/b4/c0/85b4c09c-4db3-707e-0a54-c95e60d3bbac/mza_7861046103707665682.jpg/100x100bb.jpg",
-    "desc": "News Connect（ニュースコネクト）あなたと経済をつなぐ5分間\n1日1つ、国際政治や海外のビジネスシーンを中心に、世界のメガトレンドがわかる重要ニュースを解説。朝の支度や散歩、通勤、家事の時間などにお聴きいただけるとうれしいです。日曜は経営共創基盤 代表取締役CEOの塩野誠さんとともに、1週間のニュースを雑談も交えながら、振り返っていきます。\n▼出演：\n野村高文（Podcastプロデューサー／Podcast Studio Chronicle代表）\n⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://x.com/nmrtkfm⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n塩野誠（経営共創基盤 代表取締役CEO）⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://x.com/makoto_tokyo⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n企業や政府機関にコンサルティングを行い、グローバルな企業投資の20年以上の経験を持つ。欧州VC NordicNinja を創業。地経学研究所ではテクノロジーと安全保障について研究。著書に『デジタルテクノロジーと国際政治の力学』など。ゴールドマン・サックス、ベイン&カンパニー等を経て現職。慶大法卒、ワシントン大学ロースクール法学修士\n▼News Connect 土曜版・日曜版・夕刊版 Spotifyプレイリストはこちら\n🟢土曜版\n⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://open.spotify.com/playlist/3MKhzjyNlx96n2Khmt35EK⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n🔴日曜版\n⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://open.spotify.com/playlist/2cAjmNYGXvSXCtPujQSNVb⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n🔵夕刊版 国際欄\n⁠⁠https://open.spotify.com/playlist/3CtpYOPniQT6FEuByBdfg3⁠⁠\n🟣夕刊版 文化欄\n⁠⁠⁠⁠⁠https://open.spotify.com/playlist/6DSiNeJQwWhV982h3BxOyg⁠⁠\n▼支援プログラム「Chronicleサポーター」については、こちらをご参照ください。\n⁠⁠https://chronicle-inc.net/support\nLISTENで開く"
-  },
-  {
     "id": "30e67f95-7f74-4866-a8a1-cecb3a815186",
     "podcastName": "Kevin's English Room Podcast",
     "title": "集団行動は得意ですか？",
@@ -698,16 +708,6 @@
     "audio": "https://cdn.listen.style/p/01jbb9xtgps014h4w5zw571j57/audio/published-3c4b8a56-032f-4048-909d-0705ee8896aa/f8qstjnI3M9pYQaGjGmyLtkMEY8MESsz4FWO8CjZ.mp3",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/96/a6/4a96a6a7-e328-744f-f2d4-3fb045037166/mza_9168702762650049181.jpg/100x100bb.jpg",
     "desc": "今回のテーマは「物のとけ方」です。この単元では「物が水に溶けても、水と物とを合わせた重さは変わらないこと、物が水に溶ける量には、限度があること、物が水に溶ける量は水の温度や量、溶ける物によって違うこと、また、この性質を利用して、溶けている物を取り出すことができること」を学びます。塩をひと粒だけビーカーに入れて、とけていくまで待つシンプルな導入実践を紹介します。  \n「消えた！」という驚きから、子どもたちの中から「本当になくなったのか？」「見えなくなっただけなのか？」という問いを引き出すための工夫や、大人が飽きてしまうかき混ぜる実験を子どもたちが楽しむ姿、ビーカーの目盛りの意外な裏話まで、あれこれおしゃべりしました。\n--\n★目次    \n(01:38)　シュリーレン現象をあえて封印    \n(03:54)　ひと粒の塩を5分間見守ってみたら    \n(08:07)　これが本当の個別最適    \n(24:31)　顕微鏡のなかに「立方体」がいる    \n(28:17)　かき混ぜる時間、飽きちゃうのは大人の方    \n(33:54)　ビーカーに個性ありすぎ問題    \n(39:18)　ビーカーの線をミリペンで描き分けた青春         \n(43:54)　アフタートーク    \n\n\n-\n★参考エピソード    \n#113　「消えた」の3文字が聞きたい    \nhttps://open.spotify.com/episode/5waUWCsifs1VICaEvguGPl    \n#114　おとなしいけど温めたらとんでもないやつ    \nhttps://open.spotify.com/episode/0QZRyW6pgOpQplSIjed3tV    \n#115　ゆっくり冷やすと大きく育つ！    \nhttps://open.spotify.com/episode/2DftBd2k5bk63zygVznRVM        \n\n\n-\n★番組紹介    \n聴く「新しい理科」    \n35.植物のどこを食べている？料理が楽しくなる野菜のひみつと保存の知恵    \nhttps://open.spotify.com/episode/41C7GCBE1tJWCWDZ2zdc0H       \n\n-\n★パーソナリティー    \n木月里美（武蔵野市立小学校 主任教諭）    \n 辻　 健 （筑波大学附属小学校 教諭）    \n森田雄介（東京書籍 理科編集部）\n\n\n-\n★教科書『新編 新しい理科』のご案内    \nhttps://ten.tokyo-shoseki.co.jp/text/shou/rika/\n\n\n-\n★おたよりフォーム    \n・感想やお悩み相談、「理科川柳」はこちらから！    \n　https://forms.gle/EqdeyxDS9BLnyApm8\n\n\n=\n企画協力／音響,SE製作：株式会社 雑談     \n制作：東京書籍 株式会社\n=\nLISTENで開く"
-  },
-  {
-    "id": "d4913195-b36c-4b62-95f5-027e697bf65e",
-    "podcastName": "Kevin's English Room Podcast",
-    "title": "ハッピーバースデーの歌には正しいBPMがあるらしい",
-    "date": "2026/12/2",
-    "timestamp": 1796198400000,
-    "audio": "https://anchor.fm/s/260e5c24/podcast/play/130022992/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F47dbe902-58ca-e6e8-c46b-0637ff591322.mp3",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/a6/09/48/a6094829-27bc-40d1-1715-358cf7295b73/mza_2616815330632459089.jpg/100x100bb.jpg",
-    "desc": "そんなに早いのか！！【トピックリクエスト送り先】https://forms.gle/T1DoGnv361nS8NLc7"
   },
   {
     "id": "ee9c87e4-d66f-4b27-9bcd-b5a9c49c5fe4",
